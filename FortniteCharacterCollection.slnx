@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FortniteCharacterApi/FortniteCharacterApi.csproj" />
+  <Project Path="FortniteCharacterClient/FortniteCharacterClient.csproj" />
+  <Project Path="FortniteCharacterTests/FortniteCharacterTests.csproj" />
+</Solution>

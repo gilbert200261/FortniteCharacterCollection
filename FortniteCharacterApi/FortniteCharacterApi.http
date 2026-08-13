@@ -1,0 +1,44 @@
+@FortniteCharacterApi_HostAddress = http://localhost:5198
+
+###
+GET {{FortniteCharacterApi_HostAddress}}/api/characters
+Accept: application/json
+
+###
+
+###
+GET {{FortniteCharacterApi_HostAddress}}/api/characters/1
+Accept: application/json
+
+###
+
+###
+POST {{FortniteCharacterApi_HostAddress}}/api/characters
+Content-Type: application/json
+
+{
+    "name": "Skull Trooper",
+    "rarity": "Epic",
+    "favorite": false,
+    "owned": true
+}
+
+###
+
+###
+PUT {{FortniteCharacterApi_HostAddress}}/api/characters/1
+Content-Type: application/json
+
+{
+   "name": "Peely",
+    "rarity": "Epic",
+    "favorite": false,
+    "owned": true 
+}
+
+###
+
+###
+DELETE {{FortniteCharacterApi_HostAddress}}/api/characters/5
+
+###

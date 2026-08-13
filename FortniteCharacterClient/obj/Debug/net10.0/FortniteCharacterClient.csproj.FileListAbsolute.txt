@@ -1,0 +1,15 @@
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\bin\Debug\net10.0\FortniteCharacterClient.exe
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\bin\Debug\net10.0\FortniteCharacterClient.deps.json
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\bin\Debug\net10.0\FortniteCharacterClient.runtimeconfig.json
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\bin\Debug\net10.0\FortniteCharacterClient.dll
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\bin\Debug\net10.0\FortniteCharacterClient.pdb
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.AssemblyInfoInputs.cache
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.AssemblyInfo.cs
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.csproj.CoreCompileInputs.cache
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.sourcelink.json
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.dll
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\refint\FortniteCharacterClient.dll
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.pdb
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\FortniteCharacterClient.genruntimeconfig.cache
+C:\Users\gilbe\FortniteCharacterCollection\FortniteCharacterCLient\obj\Debug\net10.0\ref\FortniteCharacterClient.dll
