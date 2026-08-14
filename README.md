@@ -31,4 +31,4 @@ What I Would Do Differently With More Time
 If I had more time, I would connect the app to a real database instead of storing everything in memory, so the data would actually save between runs. I'd also add more fields to the character data and improve the error handling throughout the app.
 
 Use of AI 
-I used AI as a learning aid to explain the questions I asked when something didn't make sense. Help for explaining concepts as I ran into them, such as namespaces, dependency injection/singletons, async/await, and how httpclient sends requests to a Web API. Help with adding singleton to program.cs
+I used AI as a learning aid to explain the questions I asked when something didn't make sense. Help for explaining concepts as I ran into them, such as namespaces, dependency injection/singletons, async/await, and how httpclient sends requests to a Web API. Help with adding singleton to program.cs. Also to help make starter code for unittest.cs
